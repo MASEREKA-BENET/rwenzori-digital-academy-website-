@@ -10,3 +10,4 @@
 .founder-grid{grid-template-columns:repeat(3,minmax(0,380px));justify-content:space-between;gap:26px}.founder-photo{display:grid;place-items:center;height:auto;aspect-ratio:3/4;background:#edf2f3}.founder-photo>.founder-portrait{position:static!important;inset:auto!important;width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important;z-index:auto!important;background:#edf2f3}
 @media(max-width:950px){.founder-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
 @media(max-width:650px){.founder-grid{grid-template-columns:1fr;gap:16px}.founder-grid .founder-card{max-width:430px;width:100%;margin-inline:auto}.founder-photo{aspect-ratio:3/4;height:auto}}
+.founder-two{aspect-ratio:4/5;background:#fff}.founder-two>.founder-portrait{background-color:#fff}
